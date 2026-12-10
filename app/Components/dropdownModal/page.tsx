@@ -64,9 +64,9 @@ export default function page({
       {/* Footer actions */}
       <div className="mt-10">
         <a
-          href="/resume.pdf"
+          href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
           download="Mariyah_Bhat_Resume.pdf"
-          className="flex items-center justify-center gap-2 w-full bg-[#A3E635] text-black font-medium py-3 rounded-lg hover:bg-[#B4F04A] transition-colors"
+          className="flex items-center justify-center gap-2 w-full bg-[#A3E635] hover:bg-[#8BC34A] text-black font-medium py-3 rounded-lg  transition-colors"
         >
           <FiDownload size={16} />
           Download Resume
@@ -74,26 +74,26 @@ export default function page({
 
         <div className="grid grid-cols-3 gap-2 mt-4">
           <a
-            href="https://github.com/your-username"
+            href="https://github.com/mariyahbhat123"
             target="_blank"
             rel="noreferrer"
-            className="text-center bg-[#1F2320] border border-[#2A2E2B] rounded-lg py-3 text-sm text-white"
+            className="text-center bg-[#1F2320] hover:bg-[#2A2E2B]  border border-[#2A2E2B] text-[#F2F4F0] rounded-lg py-3 text-sm hover:cursor-pointer"
           >
             GitHub
           </a>
 
           <a
-            href="https://linkedin.com/in/your-username"
+            href="https://www.linkedin.com/in/mariyah-bhat-699670322/"
             target="_blank"
             rel="noreferrer"
-            className="text-center bg-[#1F2320] border border-[#2A2E2B] rounded-lg py-3 text-sm text-white"
+            className="text-center bg-[#1F2320] hover:bg-[#2A2E2B]  border border-[#2A2E2B] text-[#F2F4F0] rounded-lg py-3 text-sm hover:cursor-pointer"
           >
             LinkedIn
           </a>
 
           <a
-            href="mailto:your-email@example.com"
-            className="text-center bg-[#1F2320] border border-[#2A2E2B] rounded-lg py-3 text-sm text-white"
+            href="mailto:mariyahbhat123@gmail.com"
+            className="text-center bg-[#1F2320] hover:bg-[#2A2E2B]  border border-[#2A2E2B] text-[#F2F4F0] hover:cursor-pointer rounded-lg py-3 text-sm "
           >
             Email
           </a>

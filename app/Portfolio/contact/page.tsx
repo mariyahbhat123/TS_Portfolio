@@ -39,36 +39,49 @@ export default function page({
           className={`space-y-2.5 ${isDesktop && "flex flex-row space-x-8"}`}
         >
           <div className={`${isDesktop && "w-56"}`}>
-            <button className="w-full text-[#121F00] font-semibold rounded-lg bg-[#A3E635] hover:bg-[#a2e635e9] hover:cursor-pointer py-2  flex justify-center items-center ">
+            <a
+              href="mailto:mariyahbhat123@gmail.com"
+              className="w-full text-[#121F00] font-semibold rounded-lg bg-[#A3E635] hover:bg-[#a2e635e9] hover:cursor-pointer py-2  flex justify-center items-center "
+            >
               <MdEmail className="mr-2.5" /> Email
-            </button>
+            </a>
           </div>
           {!isDesktop && (
             <div className={`flex space-x-2 `}>
-              <div className="w-1/2">
-                <button className="bg-[#1F2320] rounded-lg py-2  w-full text-center hover:bg-[#2A2E2B] hover:cursor-pointer">
-                  LinkedIn
-                </button>
-              </div>
-              <div className="w-1/2">
-                <button className="bg-[#1F2320] rounded-lg w-full text-center py-2 hover:bg-[#2A2E2B] hover:cursor-pointer">
-                  GitHub
-                </button>
-              </div>
+              <a
+                href="https://www.linkedin.com/in/mariyah-bhat-699670322/"
+                target="_blank"
+                className="bg-[#1F2320] rounded-lg py-2  w-full text-center hover:bg-[#2A2E2B] hover:cursor-pointer"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/mariyahbhat123"
+                target="_blank"
+                className="bg-[#1F2320] rounded-lg w-full text-center py-2 hover:bg-[#2A2E2B] hover:cursor-pointer"
+              >
+                GitHub
+              </a>
             </div>
           )}
           {isDesktop && (
             <>
-              <div className={`${isDesktop && "w-56"}`}>
-                <button className="bg-[#1F2320] rounded-lg py-2  w-full text-center hover:bg-[#2A2E2B] hover:cursor-pointer">
-                  LinkedIn
-                </button>
-              </div>
-              <div className={`${isDesktop && "w-56"}`}>
-                <button className="bg-[#1F2320] rounded-lg w-full text-center py-2 hover:bg-[#2A2E2B] hover:cursor-pointer">
-                  GitHub
-                </button>
-              </div>
+              <a
+                href="https://www.linkedin.com/in/mariyah-bhat-699670322/"
+                target="_blank"
+                className="bg-[#1F2320] rounded-lg py-2 w-56  text-center hover:bg-[#2A2E2B] hover:cursor-pointer"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/mariyahbhat123"
+                target="_blank"
+                className="bg-[#1F2320] rounded-lg text-center py-2 hover:bg-[#2A2E2B] hover:cursor-pointer w-56"
+              >
+                GitHub
+              </a>
             </>
           )}
           <div className={`${isDesktop && "w-56"}`}>

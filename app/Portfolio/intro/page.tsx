@@ -67,34 +67,39 @@ export default function page({
               </a>
             </div>
             <div className="flex flex-row gap-2 items-center justify-center">
-              <div>
-                <button className="bg-[#1F2320] hover:bg-[#2A2E2B]  text-[#F2F4F0]  p-2.5 rounded-lg font-semibold hover:cursor-pointer border border-[#2A2E2B]">
-                  <img
-                    src="/icons/github.svg"
-                    alt="GitHub Logo"
-                    style={{
-                      width: "20px",
-                      height: "20px",
-                      minWidth: "20px",
-                      objectFit: "contain",
-                    }}
-                  />
-                </button>
-              </div>
-              <div>
-                <button className="bg-[#1F2320] hover:bg-[#2A2E2B]  text-[#F2F4F0]  p-2.5 rounded-lg font-semibold hover:cursor-pointer border border-[#2A2E2B]">
-                  <img
-                    src="/icons/linkedin.svg"
-                    alt="LinkedIn Logo"
-                    style={{
-                      width: "20px",
-                      height: "20px",
-                      minWidth: "20px",
-                      objectFit: "contain",
-                    }}
-                  />
-                </button>
-              </div>
+              <a
+                href="https://github.com/mariyahbhat123"
+                target="_blank"
+                className="bg-[#1F2320] hover:bg-[#2A2E2B]  text-[#F2F4F0]   p-2.5 rounded-lg font-semibold hover:cursor-pointer border border-[#2A2E2B]"
+              >
+                <img
+                  src="/icons/github.svg"
+                  alt="GitHub Logo"
+                  style={{
+                    width: "20px",
+                    height: "20px",
+                    minWidth: "20px",
+                    objectFit: "contain",
+                  }}
+                />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/mariyah-bhat-699670322/"
+                target="_blank"
+                className="bg-[#1F2320] hover:bg-[#2A2E2B]  text-[#F2F4F0]  p-2.5 rounded-lg font-semibold hover:cursor-pointer border border-[#2A2E2B]"
+              >
+                <img
+                  src="/icons/linkedin.svg"
+                  alt="LinkedIn Logo"
+                  style={{
+                    width: "20px",
+                    height: "20px",
+                    minWidth: "20px",
+                    objectFit: "contain",
+                  }}
+                />
+              </a>
             </div>
           </div>
         </div>

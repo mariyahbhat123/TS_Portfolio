@@ -52,15 +52,17 @@ const personalProject = [
   },
   {
     screenshot: "",
-    title: "Project Two",
+    title: "QuizGK",
     description:
-      "Developed responsive frontend interfaces and reusable components.",
-    points: [
-      "Created reusable React components.",
-      "Integrated REST APIs.",
-      "Improved responsive layouts and user experience.",
+      "Developed a React based quiz application with live scoring and backend functionality for question management and score tracking.",
+    points: [],
+    technologies: [
+      "React.js",
+      "Javascript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
     ],
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
     screenshot: "",

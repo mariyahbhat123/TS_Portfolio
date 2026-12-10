@@ -62,7 +62,7 @@ const experiences = [
         ],
       },
       {
-        title: "Project Two",
+        title: "SmartChaosLab",
         description:
           "Developed responsive frontend interfaces and reusable components.",
         points: [
@@ -72,7 +72,7 @@ const experiences = [
         ],
       },
       {
-        title: "Project Three",
+        title: "AeroGenix Fabric",
         description: "Worked on frontend dashboard functionality.",
         points: [
           "Built interactive UI components.",
@@ -80,7 +80,7 @@ const experiences = [
         ],
       },
       {
-        title: "Project Four",
+        title: "AeroAegis Corporate Website",
         description: "Contributed to frontend development.",
         points: [
           "Developed responsive pages.",
