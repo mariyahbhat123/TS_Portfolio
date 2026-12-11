@@ -76,7 +76,7 @@ const personalProject = [
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
-    screenshot: "/projects/QuizGK.png",
+    screenshot: "/projects/QuizGk.png",
     title: "QuizGK",
     description:
       "Built a React-based quiz application with live scoring and backend functionality for question management and score tracking.",
