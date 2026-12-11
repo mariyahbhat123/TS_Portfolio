@@ -32,7 +32,7 @@ export default function page({
           LinkedIn
         </a>
         <a
-          href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+          href="/resume/Mariyah_Bhat_FrontendDev.pdf"
           download="Mariyah_Bhat_Resume.pdf"
           className="text-[#A3E635] hover:cursor-pointer"
         >

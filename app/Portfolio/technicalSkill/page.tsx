@@ -117,7 +117,7 @@ const technicalSkill = [
       "Postman",
       "Snyk",
       "Stripe (Test Mode)",
-      "Agile/Scrum",
+      "Agile",
     ],
   },
   {

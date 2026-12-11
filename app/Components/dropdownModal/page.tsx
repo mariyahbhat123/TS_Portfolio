@@ -64,7 +64,7 @@ export default function page({
       {/* Footer actions */}
       <div className="mt-10">
         <a
-          href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+          href="/resume/Mariyah_Bhat_FrontendDev.pdf"
           download="Mariyah_Bhat_Resume.pdf"
           className="flex items-center justify-center gap-2 w-full bg-[#A3E635] hover:bg-[#8BC34A] text-black font-medium py-3 rounded-lg  transition-colors"
         >

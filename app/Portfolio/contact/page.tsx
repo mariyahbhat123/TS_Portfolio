@@ -86,7 +86,7 @@ export default function page({
           )}
           <div className={`${isDesktop && "w-56"}`}>
             <a
-              href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+              href="/resume/Mariyah_Bhat_FrontendDev.pdf"
               download="Mariyah_Bhat_Resume.pdf"
               className="bg-[#1F2320] hover:bg-[#2A2E2B] hover:cursor-pointer rounded-lg w-full  py-2 flex justify-center items-center "
             >

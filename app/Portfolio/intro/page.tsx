@@ -2,16 +2,19 @@ import React from "react";
 import { FaArrowDown } from "react-icons/fa6";
 
 import { FiDownload } from "react-icons/fi";
-import { VscGithub } from "react-icons/vsc";
+
+import type { NavigationRefs } from "../../Components/navbar/page";
 
 export default function page({
   isMobile,
   isTablet,
   isDesktop,
+  onNavigate,
 }: {
   isMobile: boolean;
   isTablet: boolean;
   isDesktop: boolean;
+  onNavigate: (section: keyof NavigationRefs) => void;
 }) {
   return (
     <div
@@ -52,14 +55,17 @@ export default function page({
 
         <div className={`flex  gap-4 ${isMobile ? "flex-col" : ""}`}>
           <div className={`${isMobile ? "w-full" : "w-1/3"}`}>
-            <button className="bg-[#A3E635] hover:bg-[#8BC34A] text-[#121F00] w-full py-2 rounded-lg font-semibold flex items-center justify-center gap-x-2 hover:cursor-pointer">
+            <button
+              className="bg-[#A3E635] hover:bg-[#8BC34A] text-[#121F00] w-full py-2 rounded-lg font-semibold flex items-center justify-center gap-x-2 hover:cursor-pointer"
+              onClick={() => onNavigate("experience")}
+            >
               View My Work <FaArrowDown size={16} />
             </button>
           </div>
           <div className={` grid grid-cols-4 gap-2`}>
             <div className="col-span-3">
               <a
-                href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+                href="/resume/Mariyah_Bhat_FrontendDev.pdf"
                 download="Mariyah_Bhat_Resume.pdf"
                 className="bg-[#1F2320] hover:bg-[#2A2E2B]  border border-[#2A2E2B] text-[#F2F4F0] w-full py-2 rounded-lg font-semibold flex items-center justify-center gap-x-2 hover:cursor-pointer"
               >

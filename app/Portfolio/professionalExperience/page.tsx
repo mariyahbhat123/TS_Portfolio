@@ -49,42 +49,53 @@ const experiences = [
     company: "AeroAegis Pvt. Ltd.",
     duration: "December 2024 - March 2026",
     description:
-      "Worked on frontend development for four company projects using React.js, collaborating with backend engineers in an Agile team.",
+      "Worked on frontend development for four company projects using React.js, building dashboards, role-based interfaces, reusable components, billing pages and chat features while collaborating with backend engineers in an Agile team.",
     projects: [
       {
         title: "Maturity Spectrum 360",
         description:
-          "Developed React-based dashboard functionality for assessment scoring, maturity progression, badges and user management.",
+          "Developed React-based dashboard functionality for assessment scoring, maturity progression, badges, role-based access and user management.",
         points: [
-          "Built dashboard widgets showing assessment scores, maturity progression and badges with expandable details.",
-          "Implemented role-based UI for Admin, Resource Owner, Member and External Partner.",
-          "Developed user management tables with API-fetched data, search, pagination and CRUD modals.",
+          "Built interactive dashboard widgets displaying assessment scores, maturity progression and badges with expandable details.",
+          "Implemented role-based UI for Admin, Resource Owner, Member and External Partner, controlling screen and action visibility based on roles returned by the login API.",
+          "Developed user management tables with API-fetched data, client-side search, pagination and add/edit/delete modals with form validation.",
+          "Integrated REST APIs using Axios with loading and error states, and debugged integration issues in collaboration with backend engineers.",
+          "Built the billing interface and integrated Stripe card forms in test mode.",
+          "Created reusable components, including modals for CRUD operations and cards for displaying dashboard data.",
+          "Performed Snyk scans, reported vulnerabilities to backend engineers and fixed identified frontend issues.",
         ],
       },
       {
         title: "SmartChaosLab",
         description:
-          "Developed responsive frontend interfaces and reusable components.",
+          "Developed interactive dashboards for visualizing system performance and stress-test metrics using React.js and Recharts.",
         points: [
-          "Created reusable React components.",
-          "Integrated REST APIs.",
-          "Improved responsive layouts and user experience.",
+          "Built dashboard widgets using Recharts line charts to visualize system performance and stress-test metrics from backend API data.",
+          "Developed reusable, API-driven components shared across multiple dashboard views.",
+          "Collaborated with backend engineers to verify API data and ensure accurate dashboard visualizations.",
         ],
       },
       {
         title: "AeroGenix Fabric",
-        description: "Worked on frontend dashboard functionality.",
+        description:
+          "Developed frontend features for an AI-powered chat platform, including conversation management, AI response rendering, configuration pages and billing interfaces.",
         points: [
-          "Built interactive UI components.",
-          "Implemented dynamic data rendering.",
+          "Built message history, chat search modal and new-chat functionality for managing conversations.",
+          "Implemented AI response rendering using ReactMarkdown, supporting code blocks and numbered lists.",
+          "Developed the sidebar, header, configuration modal and Overview, Research and Handoff pages.",
+          "Implemented handoff configuration settings, including destination, channel, escalation message templates and auto-handoff toggle.",
+          "Built an API documentation page featuring categorized endpoints, search, HTTP method filters and Request, Response and Code Examples tabs.",
+          "Developed the billing page with Overview, Plans and Invoices tabs, monthly/annual plan switching and Stripe card form integration in test mode.",
         ],
       },
       {
         title: "AeroAegis Corporate Website",
-        description: "Contributed to frontend development.",
+        description:
+          "Contributed to the development of the company's corporate website using React.js and Tailwind CSS.",
         points: [
-          "Developed responsive pages.",
-          "Integrated frontend functionality with backend APIs.",
+          "Developed the contact form with form validation.",
+          "Built the website footer and several pages within the Services section.",
+          "Participated in Agile sprints and peer code reviews.",
         ],
       },
     ],

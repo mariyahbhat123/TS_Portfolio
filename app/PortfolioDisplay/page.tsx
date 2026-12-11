@@ -81,7 +81,7 @@ export default function page() {
         onMenuOpen={() => setIsMenuOpen(!isMenuOpen)}
         isMenuOpen={isMenuOpen}
       />
-      {isMenuOpen && (
+      {isMenuOpen && isDesktop ? (
         <div className="fixed inset-0 z-50 top-[50px]   bg-black/70 flex items-center justify-center p-4">
           <NavigationModal
             isOpen={isMenuOpen}
@@ -89,6 +89,8 @@ export default function page() {
             onNavigate={handleNavigation}
           />
         </div>
+      ) : (
+        ""
       )}
       <main className="">
         <div className="px-6 py-10" ref={homeRef} id="home">
@@ -96,6 +98,7 @@ export default function page() {
             isMobile={isMobile}
             isTablet={isTablet}
             isDesktop={isDesktop}
+            onNavigate={handleNavigation}
           />
         </div>
         <hr className="border-[#A0A89E] border-opacity-20" />

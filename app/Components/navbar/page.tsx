@@ -98,7 +98,7 @@ export default function page({
       {isDesktop && (
         <div>
           <a
-            href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+            href="/resume/Mariyah_Bhat_FrontendDev.pdf"
             download="Mariyah_Bhat_Resume.pdf"
             className="flex items-center justify-center gap-x-2 bg-[#1F2320] text-sm text-semibold py-2 px-4 rounded-lg border border-[#2A2E2B] hover:bg-[#2A2E2B] hover:cursor-pointer"
           >
@@ -111,7 +111,7 @@ export default function page({
         <div className="flex flex-row gap-4 items-center">
           <div>
             <a
-              href="/resume/Mariyah_Bhat_Frontend_Developer_Resume.pdf"
+              href="/resume/Mariyah_Bhat_FrontendDev.pdf"
               download="Mariyah_Bhat_Resume.pdf"
               className={`flex items-center justify-center gap-x-1 bg-[#1F2320] text-sm text-semibold rounded-lg border border-[#2A2E2B] hover:bg-[#2A2E2B] hover:cursor-pointer ${isMobile ? "py-1.5 px-2" : "py-2 px-4"}`}
             >
