@@ -14,10 +14,12 @@ import Contact from "../Portfolio/contact/page";
 import Footer from "../Components/footer/page";
 import NavigationModal from "../Components/dropdownModal/page";
 import type { NavigationRefs } from "../Components/navbar/page";
+import PortfolioSkeleton from "../Components/portfolioSkeleton/page";
 
 export default function page() {
   const [windowWidth, setWindowWidth] = useState<number>(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
 
   const homeRef = useRef<HTMLDivElement>(null);
   const aboutRef = useRef<HTMLDivElement>(null);
@@ -70,6 +72,18 @@ export default function page() {
     dispatch(setActiveSection(section));
     setIsMenuOpen(false);
   };
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (isLoading) {
+    return <PortfolioSkeleton />;
+  }
 
   return (
     <div>
